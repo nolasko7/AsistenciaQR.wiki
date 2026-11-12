@@ -1,10 +1,10 @@
 # Evidencia de las reuniones
 
-*(Imagen disponible en Confluence)*
+![Captura de pantalla 2026-10-02 145355](https://github.com/user-attachments/assets/0663ead5-44b4-4900-9cd8-c8319b2073f7)
 
-*(Imagen disponible en Confluence)*
+![Captura de pantalla 2026-10-02 145407](https://github.com/user-attachments/assets/05561671-5b2a-43e9-a6f7-bc636a7e005f)
 
-*(Imagen disponible en Confluence)*
+![Captura de pantalla 2026-10-02 155241](https://github.com/user-attachments/assets/0c15d85a-a609-4dca-9fe1-6d8b344d4537)
 
 ---
 
