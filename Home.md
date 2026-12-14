@@ -29,6 +29,18 @@
 
 > El sistema debe permitir registrar la asistencia y preservar la integridad y confidencialidad de los datos personales. Se considera crítico cualquier error que impida registrar la asistencia o comprometa esos datos. La aceptación del entregable debe validarse mediante pruebas.
 
+## Portal de conocimiento
+
+| Si querés saber… | Mirá |
+| --- | --- |
+| ¿Qué aprendimos? | [Lecciones aprendidas](Lecciones-aprendidas) |
+| ¿Cómo hago una tarea repetitiva? | [Cómo hacer](Como-hacer) |
+| ¿Ya pasó este problema? | [Registro de problemas](Registro-de-problemas) |
+| ¿Cuánto llevamos de tiempo y costo? | [Estadísticas](Estadisticas) |
+| ¿Qué normas aplican y cómo se cuidan los datos? | [Normativa y datos sensibles](Normativa) |
+
+Para buscar en todo el contenido, usá el buscador de la wiki.
+
 ## Próximos datos por completar
 
 - Instrucciones detalladas de uso de QR y NFC.
